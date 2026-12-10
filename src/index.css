@@ -11,7 +11,7 @@
 }
 
 @utility gd-text {
-  font-family: var(--font-gd);
+  font-family: var(--font-gd), serif;
   color: white;
   -webkit-text-stroke: 4px black;
   paint-order: stroke fill;
